@@ -829,7 +829,38 @@
     </div>
 
     <div class="adm-card">
-      <h2>지난 모임 페이지 — 11월 1일 모임 (최상단)</h2>
+      <h2>지난 모임 페이지 — 11월 29일 모임 (최상단)</h2>
+      <p class="adm-desc">지난 모임 참가자 페이지 제목 바로 아래, 기존 11월 1일 모임보다 위에 표시되는 신규 모임 사진입니다. 날짜와 사진 6장을 각각 클릭하여 업로드하고, 상단 또는 하단의 저장 버튼을 누르면 past 페이지에 반영됩니다.</p>
+      <div class="adm-field">
+        <label>모임 날짜</label>
+        <input type="text" data-key="nov29_gallery_date" value="2026년 11월 29일 (일)" style="font-size:18px;font-weight:600;">
+        <p class="adm-hint">예: 2026년 11월 29일 (일) 또는 11월 29일</p>
+      </div>
+      <div class="adm-field">
+        <label>11월 29일 모임 사진 (6장)</label>
+        <div class="adm-img-grid">
+          <div class="adm-img-slot" data-img-key="nov29_gallery_1"><span class="adm-label-tag">1</span><img><div class="adm-placeholder">클릭하여 업로드</div><div class="adm-uploading-badge">업로드 중...</div><input type="file" accept="image/*"></div>
+          <div class="adm-img-slot" data-img-key="nov29_gallery_2"><span class="adm-label-tag">2</span><img><div class="adm-placeholder">클릭하여 업로드</div><div class="adm-uploading-badge">업로드 중...</div><input type="file" accept="image/*"></div>
+          <div class="adm-img-slot" data-img-key="nov29_gallery_3"><span class="adm-label-tag">3</span><img><div class="adm-placeholder">클릭하여 업로드</div><div class="adm-uploading-badge">업로드 중...</div><input type="file" accept="image/*"></div>
+          <div class="adm-img-slot" data-img-key="nov29_gallery_4"><span class="adm-label-tag">4</span><img><div class="adm-placeholder">클릭하여 업로드</div><div class="adm-uploading-badge">업로드 중...</div><input type="file" accept="image/*"></div>
+          <div class="adm-img-slot" data-img-key="nov29_gallery_5"><span class="adm-label-tag">5</span><img><div class="adm-placeholder">클릭하여 업로드</div><div class="adm-uploading-badge">업로드 중...</div><input type="file" accept="image/*"></div>
+          <div class="adm-img-slot" data-img-key="nov29_gallery_6"><span class="adm-label-tag">6</span><img><div class="adm-placeholder">클릭하여 업로드</div><div class="adm-uploading-badge">업로드 중...</div><input type="file" accept="image/*"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="adm-card">
+      <h2>11월 29일 참가자 명단</h2>
+      <p class="adm-desc">메인 신청자 명단을 복사하여 별도로 보관합니다. 저장 후 메인 명단을 변경해도 지난 모임 명단은 유지됩니다.</p>
+      <button type="button" class="adm-btn" id="copyNov29Roster">메인 신청자 명단 가져오기</button>
+      <div class="adm-row2" style="margin-top:16px">
+        <div class="adm-field"><label>남성 참가자 (한 줄에 한 명)</label><textarea data-key="nov29_men_list" rows="18"></textarea></div>
+        <div class="adm-field"><label>여성 참가자 (한 줄에 한 명)</label><textarea data-key="nov29_women_list" rows="18"></textarea></div>
+      </div>
+    </div>
+
+    <div class="adm-card">
+      <h2>지난 모임 페이지 — 11월 1일 모임</h2>
       <p class="adm-desc">지난 모임 참가자 페이지 제목 바로 아래, 기존 9월 27일 모임보다 위에 표시되는 신규 모임 사진입니다. 날짜와 사진 6장을 각각 클릭하여 업로드하고, 상단 또는 하단의 저장 버튼을 누르면 past 페이지에 반영됩니다.</p>
       <div class="adm-field">
         <label>모임 날짜</label>
@@ -1188,7 +1219,7 @@
   const imgDocRef = (key) => doc(db, "site_images", key);
 
   /* ---------- 방문자 화면: 저장된 콘텐츠 불러와 표시 ---------- */
-  const ALL_IMG_KEYS = ['hero_image','nov_gallery_1','nov_gallery_2','nov_gallery_3','nov_gallery_4','nov_gallery_5','nov_gallery_6','gallery_1','gallery_2','gallery_3','gallery_4','gallery_5','gallery_6','past_gallery_1','past_gallery_2','past_gallery_3','past_gallery_4','past_gallery_5','past_gallery_6','latest_gallery_1','latest_gallery_2','latest_gallery_3','latest_gallery_4','latest_gallery_5','latest_gallery_6','older_gallery_1','older_gallery_2','older_gallery_3','older_gallery_4','older_gallery_5','older_gallery_6','current_gallery_1','current_gallery_2','current_gallery_3','current_gallery_4','current_gallery_5','current_gallery_6'];
+  const ALL_IMG_KEYS = ['nov29_gallery_1','nov29_gallery_2','nov29_gallery_3','nov29_gallery_4','nov29_gallery_5','nov29_gallery_6','hero_image','nov_gallery_1','nov_gallery_2','nov_gallery_3','nov_gallery_4','nov_gallery_5','nov_gallery_6','gallery_1','gallery_2','gallery_3','gallery_4','gallery_5','gallery_6','past_gallery_1','past_gallery_2','past_gallery_3','past_gallery_4','past_gallery_5','past_gallery_6','latest_gallery_1','latest_gallery_2','latest_gallery_3','latest_gallery_4','latest_gallery_5','latest_gallery_6','older_gallery_1','older_gallery_2','older_gallery_3','older_gallery_4','older_gallery_5','older_gallery_6','current_gallery_1','current_gallery_2','current_gallery_3','current_gallery_4','current_gallery_5','current_gallery_6'];
 
   // 방문자 화면에는 메인에 보이는 사진 7장만 필요합니다. (나머지는 past 페이지/관리자 전용)
   const VISITOR_IMG_KEYS = ['gallery_1','gallery_2','gallery_3','gallery_4','gallery_5','gallery_6'];
@@ -1319,6 +1350,14 @@
             el.value = key === 'past_date' ? pastListDisplayText(data.texts[key]) : data.texts[key];
           }
         });
+        // 기존 메인 명단을 11월 29일 보관용 입력란에 초기 복사합니다.
+        if (/11\s*월\s*29/.test(data.texts?.past_date || '')) {
+          ['men', 'women'].forEach((sex) => {
+            const target = document.querySelector(`[data-key="nov29_${sex}_list"]`);
+            const source = data.texts?.[`${sex}_list`];
+            if (!target.value.trim() && typeof source === 'string' && /[남여]자\s*\d+\s*호/.test(source)) target.value = source;
+          });
+        }
         admPastDatePreview();
         document.querySelectorAll('#admPanel [data-link-key]').forEach(el => {
           const key = el.getAttribute('data-link-key');
@@ -1344,6 +1383,16 @@
       console.error('어드민 콘텐츠 로딩 실패:', err);
     }
   };
+
+  document.getElementById('copyNov29Roster').addEventListener('click', () => {
+    const date = document.querySelector('[data-key="past_date"]').value;
+    if (!/11\s*월\s*29/.test(date) && !confirm('메인 명단 날짜가 11월 29일이 아닙니다. 그래도 복사할까요?')) return;
+    const fields = ['men','women'].map(sex => ({ target: document.querySelector(`[data-key="nov29_${sex}_list"]`), source: document.querySelector(`[data-key="${sex}_list"]`).value }));
+    if (fields.some(f => !f.source.trim())) { alert('메인 신청자 명단을 먼저 확인해주세요.'); return; }
+    if (fields.some(f => f.target.value.trim()) && !confirm('기존 11월 29일 명단을 덮어쓸까요?')) return;
+    fields.forEach(f => f.target.value = f.source);
+    alert('복사했습니다. 저장 버튼을 눌러 보관해주세요.');
+  });
 
   /* ---------- 이미지 압축 ---------- */
   function admCompressImage(file, maxDim, quality) {
@@ -1451,7 +1500,7 @@
           texts[key] = el.value; // 특수문자와 공백을 포함한 입력 원문 그대로 저장
           return;
         }
-        texts[key] = (key === 'men_list' || key === 'women_list' || key === 'nov_men_list' || key === 'nov_women_list')
+        texts[key] = (key === 'men_list' || key === 'women_list' || key === 'nov_men_list' || key === 'nov_women_list' || key === 'nov29_men_list' || key === 'nov29_women_list')
           ? el.value.trim()
           : admApplyMarkdown(el.value.trim());
       });
